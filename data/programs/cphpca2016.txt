@@ -1,0 +1,8 @@
+# CPHPCA 2016 (2nd CPHPCA), held with CSE 2016
+# source: https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-February/002644.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Pedro Valero-Lara {Pedro Valero-Lara Dblpahxjhge} [organizer]; Fernando L. Pelayo {Fernando L. Pelayo Dblpfbxdefh} [organizer]
+@session Invited talks | 
+@keynote GPGPU: Challenges ahead | Manuel Ujaldon {Manuel Ujaldon Dblpfixcgce}

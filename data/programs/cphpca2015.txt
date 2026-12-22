@@ -1,0 +1,12 @@
+# CPHPCA 2015 (1st CPHPCA), held with ARCS 2015
+# source: https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Pedro Valero-Lara {Pedro Valero-Lara Dblpahxjhge} [organizer]; Fernando L. Pelayo {Fernando L. Pelayo Dblpfbxdefh} [organizer]; Johan Jansson {Johan Jansson Dblpdfxcbib} [organizer]
+@session Invited talks | 
+@keynote Emerging trends in GPU computing and new CUDA features | Manuel Ujaldon {Manuel Ujaldon Dblpfixcgce}
+@session Papers | 
+Performance Optimizations for an Automatic Target Generation Process in Hyperspectral Analysis | Fernando Sierra-Pajuelo {Fernando Sierra-Pajuelo Dblpbhixdcgb}; Abel Paz-Gallardo {Abel Paz-Gallardo Dblpgdxfjbf}; Antonio Plaza {Antonio Plaza Dblppxantoniojplaza}
+Full-Overlapped Concurrent Kernels | Pedro Valero-Lara {Pedro Valero-Lara Dblpahxjhge}; Fernando L. Pelayo {Fernando L. Pelayo Dblpfbxdefh}
+Floating Point Units Efficiency in Multi-Core Processors | Alexandre Aminot {Alexandre Aminot Dblpbdaxfjbe}; Yves Lhuillier {Yves Lhuillier Dblphaxedce}; Andrea Castagnetti {Andrea Castagnetti Dblpgexiheg}; Henri-Pierre Charles {Henri-Pierre Charles Dblpijxdafb}
+On the Synthesis and Reconfiguration of Pipelines | Diogo Telmo Neves {Diogo Telmo Neves Dblpaaxidfe}; Rui C. Gonçalves {Rui C. Gonçalves Dblpcexhahh}

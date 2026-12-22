@@ -1,0 +1,15 @@
+# One row per programme item of CPHPCA. Read by tools/import_items.py.
+year	kind	title	people	source
+2015	session	Organizers		https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	talk	Organizing committee	Pedro Valero-Lara [organizer]#07/9764;Fernando L. Pelayo [organizer]#51/3457;Johan Jansson [organizer]#35/2181	https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	session	Invited talks		https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	keynote	Emerging trends in GPU computing and new CUDA features	Manuel Ujaldon#58/2624	https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	session	Papers		https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	paper	Performance Optimizations for an Automatic Target Generation Process in Hyperspectral Analysis	Fernando Sierra-Pajuelo#178/3261;Abel Paz-Gallardo#63/5915;Antonio Plaza#p/AntonioJPlaza	https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	paper	Full-Overlapped Concurrent Kernels	Pedro Valero-Lara#07/9764;Fernando L. Pelayo#51/3457	https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	paper	Floating Point Units Efficiency in Multi-Core Processors	Alexandre Aminot#130/5914;Yves Lhuillier#70/4324;Andrea Castagnetti#64/8746;Henri-Pierre Charles#89/3051	https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2015	paper	On the Synthesis and Reconfiguration of Pipelines	Diogo Telmo Neves#00/8354;Rui C. Gonçalves#24/7077	https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2016	session	Organizers		https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-February/002644.html
+2016	talk	Organizing committee	Pedro Valero-Lara [organizer]#07/9764;Fernando L. Pelayo [organizer]#51/3457	https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-February/002644.html
+2016	session	Invited talks		https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-February/002644.html
+2016	keynote	GPGPU: Challenges ahead	Manuel Ujaldon#58/2624	https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-February/002644.html
