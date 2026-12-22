@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Organizers,,,,cphpca2015.txt
+1,2015,talk,Organizing committee,Pedro Valero-Lara (organizer); Fernando L. Pelayo (organizer); Johan Jansson (organizer),Organizers,,cphpca2015.txt
+1,2015,session,Invited talks,,,,cphpca2015.txt
+1,2015,keynote,Emerging trends in GPU computing and new CUDA features,Manuel Ujaldon,Invited talks,,cphpca2015.txt
+1,2015,session,Papers,,,,cphpca2015.txt
+1,2015,paper,Performance Optimizations for an Automatic Target Generation Process in Hyperspectral Analysis,Fernando Sierra-Pajuelo; Abel Paz-Gallardo; Antonio Plaza,Papers,,cphpca2015.txt
+1,2015,paper,Full-Overlapped Concurrent Kernels,Pedro Valero-Lara; Fernando L. Pelayo,Papers,,cphpca2015.txt
+1,2015,paper,Floating Point Units Efficiency in Multi-Core Processors,Alexandre Aminot; Yves Lhuillier; Andrea Castagnetti; Henri-Pierre Charles,Papers,,cphpca2015.txt
+1,2015,paper,On the Synthesis and Reconfiguration of Pipelines,Diogo Telmo Neves; Rui C. Gonçalves,Papers,,cphpca2015.txt
+2,2016,session,Organizers,,,,cphpca2016.txt
+2,2016,talk,Organizing committee,Pedro Valero-Lara (organizer); Fernando L. Pelayo (organizer),Organizers,,cphpca2016.txt
+2,2016,session,Invited talks,,,,cphpca2016.txt
+2,2016,keynote,GPGPU: Challenges ahead,Manuel Ujaldon,Invited talks,,cphpca2016.txt

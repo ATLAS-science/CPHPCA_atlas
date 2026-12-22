@@ -1,0 +1,4 @@
+# One row per edition of CPHPCA. Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2015	1	arcs	March 24-27, 2015	Porto, Portugal	https://lists.mcs.anl.gov/pipermail/hpc-announce/2014-October/001529.html
+2	2016	2	cse	24-26 August 2016	Paris, France	https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-February/002644.html

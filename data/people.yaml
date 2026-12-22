@@ -1,0 +1,25 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:abel-paz-gallardo-dblpgdxfjbf, dblp: "63/5915"}
+  - {id: name:alexandre-aminot-dblpbdaxfjbe, dblp: "130/5914"}
+  - {id: name:andrea-castagnetti-dblpgexiheg, dblp: "64/8746"}
+  - {id: name:antonio-plaza-dblppxantoniojplaza, dblp: "p/AntonioJPlaza"}
+  - {id: name:diogo-telmo-neves-dblpaaxidfe, dblp: "00/8354"}
+  - {id: name:fernando-l-pelayo-dblpfbxdefh, dblp: "51/3457"}
+  - {id: name:fernando-sierra-pajuelo-dblpbhixdcgb, dblp: "178/3261"}
+  - {id: name:henri-pierre-charles-dblpijxdafb, dblp: "89/3051"}
+  - {id: name:johan-jansson-dblpdfxcbib, dblp: "35/2181"}
+  - {id: name:manuel-ujaldon-dblpfixcgce, dblp: "58/2624"}
+  - {id: name:pedro-valero-lara-dblpahxjhge, dblp: "07/9764"}
+  - {id: name:rui-c-goncalves-dblpcexhahh, dblp: "24/7077"}
+  - {id: name:yves-lhuillier-dblphaxedce, dblp: "70/4324"}
